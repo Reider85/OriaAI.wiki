@@ -1,4 +1,25 @@
+<div align="center">
+
 # OriaAI Wiki
+
+**Production-grade AI agents you can actually trust — cancellable, auditable, and grounded in your documents.**
+
+LangGraph agent orchestration · Hybrid RAG (BM25 + vector + rerankers) · PII-aware dual-stream logging · Multi-provider LLMs · Full local stack in one command
+
+[![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://github.com/Reider85/OriaAI/blob/main/LICENSE)
+[![Python 3.11+](https://img.shields.io/badge/python-3.11+-3776AB.svg?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![Tests: 194 passing](https://img.shields.io/badge/tests-194%20passing-brightgreen.svg)](https://github.com/Reider85/OriaAI/blob/main/docs/README.md#testing)
+[![Latest Release](https://img.shields.io/github/v/release/Reider85/OriaAI?include_prereleases&sort=semver)](https://github.com/Reider85/OriaAI/releases)
+[![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-336791.svg?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Infra: Redis | MinIO | Vault](https://img.shields.io/badge/infra-Redis%20%7C%20MinIO%20%7C%20Vault-red.svg)](https://github.com/Reider85/OriaAI/blob/main/docs/README.md#what-is-running-after-start)
+[![Code style: ruff](https://img.shields.io/badge/code%20style-ruff-000000.svg)](https://docs.astral.sh/ruff/)
+[![Type check: mypy](https://img.shields.io/badge/types-mypy-2.7.0+-blue.svg)](http://mypy-lang.org/)
+
+[Website](https://reider85.github.io/OriaAI/) · [Quick start](https://github.com/Reider85/OriaAI/blob/main/README.md#quick-start) · [Full documentation](https://github.com/Reider85/OriaAI/blob/main/docs/README.md) · [Environment variables](https://github.com/Reider85/OriaAI/blob/main/ENV.md) · [Contributing](https://github.com/Reider85/OriaAI/blob/main/CONTRIBUTING.md)
+
+</div>
+
+---
 
 > Practical guide for running OriaAI as a search and question-answering layer over corporate documents, configuring retrieval quality, evaluating changes, and designing agent workflows.
 
